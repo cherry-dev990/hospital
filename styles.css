@@ -191,3 +191,31 @@ body{font-size:16px;line-height:1.65}
 @media(max-width:760px){.hero-medical-model{top:67px;right:-2%;width:min(60vw,340px);height:min(39vh,315px);transform:none;filter:drop-shadow(0 14px 22px #06172538)}}
 @media(max-width:430px){.hero-medical-model{top:70px;right:-3%;width:min(58vw,280px);height:min(37vh,300px)}}
 @media(prefers-reduced-motion:reduce){.hero-medical-model,.hero-medical-model.is-loaded{transition:none;transform:none}}
+
+/* Place the stethoscope in its own illuminated space, clear of the hospital photo. */
+@media(min-width:761px){
+  .hero::before{content:"";position:absolute;z-index:0;left:-4%;top:50%;width:min(48vw,650px);height:min(82vh,820px);transform:translateY(-50%);pointer-events:none;background:radial-gradient(ellipse at center,rgba(87,218,235,.34) 0%,rgba(32,128,164,.2) 34%,rgba(7,24,39,0) 72%);filter:blur(9px)}
+  .hero-shade{background:linear-gradient(90deg,rgba(7,24,39,.83) 0%,rgba(7,24,39,.74) 45%,rgba(7,24,39,.68) 100%),linear-gradient(0deg,rgba(7,24,39,.82),transparent 38%,rgba(7,24,39,.25))}
+  .hero-medical-model{left:1%;right:auto;top:50%;width:min(35vw,460px);height:min(74vh,660px);filter:drop-shadow(0 0 22px rgba(97,226,235,.35)) drop-shadow(0 24px 34px #06172542)}
+  .hero-content{left:39%;width:min(54%,680px);top:49%;transform:translateY(-48%)}
+  .hero h1{font-size:clamp(54px,6.1vw,86px);letter-spacing:-.055em}
+}
+@media(min-width:761px) and (max-width:1050px){
+  .hero-medical-model{left:0;width:36vw;height:68vh}
+  .hero-content{left:37%;width:59%}
+  .hero h1{font-size:clamp(50px,6.1vw,66px);letter-spacing:-.055em}
+  .hero-buttons{gap:8px}
+  .hero-buttons .button{padding-left:16px;padding-right:16px;gap:14px}
+}
+@media(max-width:760px){
+  .hero::before{content:"";position:absolute;z-index:0;left:-12%;top:270px;width:64vw;height:370px;pointer-events:none;background:radial-gradient(ellipse at center,rgba(87,218,235,.36) 0%,rgba(32,128,164,.2) 40%,rgba(7,24,39,0) 74%);filter:blur(8px)}
+  .hero-shade{background:linear-gradient(90deg,rgba(7,24,39,.74),rgba(7,24,39,.43)),linear-gradient(0deg,#102638 34%,rgba(16,38,56,.2) 70%,rgba(16,38,56,.18))}
+  .hero-photo{left:auto;right:0;top:65px;bottom:auto;width:65%;height:470px;transform:none;background-size:auto 100%;background-position:right top}
+  .hero-medical-model{left:0;right:auto;top:67px;width:44vw;height:min(39vh,315px);transform:none;filter:drop-shadow(0 0 17px rgba(97,226,235,.42)) drop-shadow(0 14px 22px #06172538)}
+  .hero-medical-model.is-loaded{transform:none}
+}
+@media(max-width:430px){
+  .hero::before{top:245px;width:68vw;height:340px}
+  .hero-photo{top:70px;height:420px;width:65%}
+  .hero-medical-model{top:70px;width:46vw;height:min(37vh,300px)}
+}
