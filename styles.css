@@ -183,3 +183,11 @@ body{font-size:16px;line-height:1.65}
   .care-item{display:block;flex:none;width:100%;min-height:205px;border-radius:8px}
 }
 @media(max-width:350px){.services.section-pad,.care .care-inner{padding-left:14px;padding-right:14px}.service-card,.service-card.service-feature,.service-card.service-lab{height:min(68svh,500px);min-height:410px;max-height:500px}}
+
+.hero-medical-model{position:absolute;z-index:1;top:49%;right:3.5%;width:min(39vw,520px);height:min(78vh,720px);padding:0;background:transparent;--poster-color:transparent;--progress-bar-color:var(--aqua);opacity:0;transform:translate3d(0,-47%,14px);filter:drop-shadow(0 24px 34px #06172542);transition:opacity 1s var(--ease),transform 1.2s var(--ease)}
+.hero-medical-model.is-loaded{opacity:.96;transform:translate3d(0,-50%,0)}
+.hero-medical-model::part(default-progress-bar){height:2px;background:var(--aqua)}
+@media(max-width:1050px){.hero-medical-model{right:1.5%;width:min(42vw,460px);height:min(74vh,650px)}}
+@media(max-width:760px){.hero-medical-model{top:67px;right:-2%;width:min(60vw,340px);height:min(39vh,315px);transform:none;filter:drop-shadow(0 14px 22px #06172538)}}
+@media(max-width:430px){.hero-medical-model{top:70px;right:-3%;width:min(58vw,280px);height:min(37vh,300px)}}
+@media(prefers-reduced-motion:reduce){.hero-medical-model,.hero-medical-model.is-loaded{transition:none;transform:none}}

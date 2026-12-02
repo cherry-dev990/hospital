@@ -6,6 +6,14 @@
   const appointmentDialog = document.querySelector('#appointmentModal');
   const form = document.querySelector('#appointmentForm');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const heroModel = document.querySelector('#heroMedicalModel');
+
+  if (heroModel) {
+    if (reducedMotion) heroModel.removeAttribute('auto-rotate');
+    const revealHeroModel = () => heroModel.classList.add('is-loaded');
+    heroModel.addEventListener('load', revealHeroModel, { once: true });
+    if (heroModel.loaded) revealHeroModel();
+  }
 
   document.querySelector('#year').textContent = new Date().getFullYear();
 
